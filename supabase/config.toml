@@ -1,0 +1,2 @@
+[functions.fetch-job-posting]
+verify_jwt = false
